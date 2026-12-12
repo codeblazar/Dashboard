@@ -1,69 +1,69 @@
 {
-  "updatedAt": "2026-12-11T11:24:48.652Z",
+  "updatedAt": "2026-12-12T11:43:36.480Z",
   "stocks": [
     {
       "symbol": "AAPL",
       "name": "Apple",
-      "price": 341.43,
-      "change": -10.839999999999975,
-      "changePct": -3.0771851136911956,
-      "prevClose": 352.27
+      "price": 338.65,
+      "change": -2.7800000000000296,
+      "changePct": -0.814222534633755,
+      "prevClose": 341.43
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 125.57,
-      "change": -7.25,
-      "changePct": -5.458515283842795,
-      "prevClose": 132.82
+      "price": 127.53,
+      "change": 1.960000000000008,
+      "changePct": 1.5608823763637876,
+      "prevClose": 125.57
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
-      "price": 347.87,
-      "change": -1.1499999999999773,
-      "changePct": -0.32949401180447463,
-      "prevClose": 349.02
+      "price": 349.17,
+      "change": 1.3000000000000114,
+      "changePct": 0.37370282001897587,
+      "prevClose": 347.87
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
-      "price": 271.98,
-      "change": -10.560000000000002,
-      "changePct": -3.7375238904225956,
-      "prevClose": 282.54
+      "price": 268.85,
+      "change": -3.1299999999999955,
+      "changePct": -1.150819913228912,
+      "prevClose": 271.98
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
-      "price": 249.89,
-      "change": -7.660000000000025,
-      "changePct": -2.974179770918278,
-      "prevClose": 257.55
+      "price": 252.39,
+      "change": 2.5,
+      "changePct": 1.0004401936852214,
+      "prevClose": 249.89
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
-      "price": 441.6,
-      "change": -16.289999999999964,
-      "changePct": -3.5576230098931982,
-      "prevClose": 457.89
+      "price": 439.91,
+      "change": -1.6899999999999977,
+      "changePct": -0.3826992753623183,
+      "prevClose": 441.6
     },
     {
       "symbol": "MSTR",
       "name": "Strategy",
-      "price": 64.33,
-      "change": -5.769999999999996,
-      "changePct": -8.23109843081312,
-      "prevClose": 70.1
+      "price": 60.16,
+      "change": -4.170000000000002,
+      "changePct": -6.482201150318673,
+      "prevClose": 64.33
     },
     {
       "symbol": "PLTR",
       "name": "Palantir",
-      "price": 180.87,
-      "change": -7.539999999999992,
-      "changePct": -4.001910726606864,
-      "prevClose": 188.41
+      "price": 179.83,
+      "change": -1.039999999999992,
+      "changePct": -0.5749986177917797,
+      "prevClose": 180.87
     }
   ],
   "stockFearGreed": {
@@ -72,7 +72,7 @@
     "previousClose": 24
   },
   "btcFearGreed": {
-    "value": 5,
+    "value": 7,
     "rating": "Extreme Fear"
   }
 }
